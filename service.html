@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Services</title>
+    <link rel="icon" href="favi.png" type="image/png" sizes="16x16">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .navbar {
+            background-color: black;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .navbar a:hover,
+        .navbar a.active {
+            color: #667eea;
+            background-color: rgba(102, 126, 234, 0.2);
+        }
+
+        .services-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            padding: 40px 20px;
+        }
+
+        .html, .css, .js {
+            background-color: rgba(255, 255, 255, 0.95);
+            padding: 20px;
+            max-width: 300px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+            text-align: center;
+        }
+        .html img, .css img, .js img {
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .html h2, .css h2, .js h2 {
+            margin-bottom: 15px;
+            color: #333;
+        }
+        .html button, .css button, .js button {
+            padding: 10px 20px;
+            border: none;
+            background-color: #667eea;
+            color: white;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        .html button:hover, .css button:hover, .js button:hover {
+            background-color: #5a67d8;
+        }
+
+    </style>
+    <script src="https://kit.fontawesome.com/4a3bcd56c5.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+        <a href="portfulio.html"><i class="fa-solid fa-briefcase"></i> Portfolio</a>
+        <a href="contract.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+        <a href="service.html" class="active"><i class="fa-solid fa-pen-nib"></i> Services</a>
+    </div>
+
+    <div class="services-container">
+        <div class="html">
+            <img src="html.jpg" alt="">
+            <h2>HTML</h2>
+            <button>Learn More</button>
+        </div>
+        <div class="css">
+            <img src="css.jpg" alt="">
+            <h2>CSS</h2>
+            <button>Learn More</button>
+        </div>
+        <div class="js">
+            <img src="js.png" alt="">
+            <h2>JavaScript</h2>
+            <button>Learn More</button>
+        </div>
+    </div>
+    
+</body>
+</html>

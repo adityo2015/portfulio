@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naziur Rahman Adityo - Home</title>
+    <link rel="icon" href="favi.png" type="image/png" sizes="16x16">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            color: #333;
+        }
+
+        .navbar {
+            background-color: black;
+            padding: 15px 20px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            font-size: 16px;
+            transition: color 0.3s;
+            padding: 8px 12px;
+            border-radius: 4px;
+            font-weight: 500;
+        }
+
+        .navbar a:hover,
+        .navbar a.active {
+            color: #667eea;
+            background-color: rgba(102, 126, 234, 0.2);
+        }
+        .container {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .container h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+            animation: slideDown 0.6s ease;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        .container p {
+            font-size: 20px;
+            opacity: 0.95;
+            font-weight: 300;
+        }
+
+        .container2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 1100px;
+            margin: 40px auto;
+            padding: 20px;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .subcont1 {
+            flex-shrink: 0;
+        }
+
+        .subcont1 img {
+            width: 250px;
+            height: 250px;
+            border-radius: 50%;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border: 4px solid white;
+        }
+
+        .subcont1 img:hover {
+            transform: scale(1.08) rotate(2deg);
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+        }
+
+        .subcont2 {
+            flex: 1;
+            min-width: 320px;
+            background-color: white;
+            padding: 50px;
+            border-radius: 16px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+        }
+
+        .subcont2 h2 {
+            color: #667eea;
+            margin-bottom: 25px;
+            font-size: 32px;
+            font-weight: 700;
+        }
+
+        .subcont2 p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 25px;
+            font-size: 16px;
+        }
+
+        .info-box {
+            margin: 25px 0;
+            padding: 25px;
+            background: linear-gradient(135deg, #f8f9fa 0%, #f0f1ff 100%);
+            border-left: 5px solid #667eea;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+        }
+
+        .info-box:hover {
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.2);
+            transform: translateX(5px);
+        }
+
+        .info-box p {
+            color: #333;
+            font-weight: 500;
+            margin: 0;
+        }
+
+        .btn-group {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+            justify-content: flex-start;
+            flex-wrap: wrap;
+        }
+
+        .btn1, .btn2 {
+            padding: 14px 32px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn1 {
+            background: linear-gradient(135deg, #667eea 0%, #5568d3 100%);
+            color: white;
+        }
+
+        .btn1:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn2 {
+            background: linear-gradient(135deg, #f093fb 0%, #e074e8 100%);
+            color: white;
+        }
+
+        .btn2:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(240, 147, 251, 0.4);
+        }
+
+        @keyframes slideDown {
+            from {
+                opacity: 0;
+                transform: translateY(-40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 40px 20px;
+            }
+
+            .container h1 {
+                font-size: 36px;
+            }
+
+            .container p {
+                font-size: 18px;
+            }
+
+            .container2 {
+                flex-direction: column;
+                gap: 30px;
+                padding: 20px;
+            }
+
+            .subcont1 img {
+                width: 200px;
+                height: 200px;
+            }
+
+            .subcont2 {
+                padding: 35px 25px;
+            }
+
+            .navbar {
+                flex-wrap: wrap;
+            }
+
+            .navbar a {
+                padding: 14px 15px;
+                font-size: 14px;
+            }
+
+            .btn-group {
+                flex-direction: column;
+            }
+
+            .btn1, .btn2 {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container h1 {
+                font-size: 28px;
+            }
+
+            .container p {
+                font-size: 16px;
+            }
+
+            .subcont1 img {
+                width: 160px;
+                height: 160px;
+            }
+
+            .subcont2 {
+                padding: 25px 18px;
+            }
+
+            .subcont2 h2 {
+                font-size: 24px;
+            }
+
+            .btn1, .btn2 {
+                padding: 12px 24px;
+                font-size: 14px;
+            }
+        }
+    </style>
+    <script src="https://kit.fontawesome.com/4a3bcd56c5.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <div class="navbar">
+        <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+        <a href="about.html"><i class="fa-solid fa-user"></i> About</a>
+        <a href="portfulio.html"><i class="fa-solid fa-briefcase"></i> Portfolio</a>
+        <a href="contract.html"><i class="fa-solid fa-envelope"></i> Contact</a>
+        <a href="service.html"><i class="fa-solid fa-pen-nib"></i> Services</a>
+    </div>
+
+    <div class="container">
+        <h1>Hi! I'm Naziur Rahman Adityo</h1>
+        <p>Welcome to my portfolio website!</p>
+    </div>
+
+    <div class="container2">
+        <div class="subcont1">
+            <img src="mypp.png" alt="My Profile Picture">
+        </div>
+        <div class="subcont2">
+            <h2>About Me</h2>
+            <p>I'm a passionate web developer with a knack for creating dynamic and responsive websites. With a strong foundation in HTML, CSS, and JavaScript, I enjoy bringing ideas to life on the web. My goal is to craft user-friendly experiences that not only look great but also function seamlessly across all devices.</p>
+            <div class="info-box">
+                <p>💡 I specialize in responsive design, modern web standards, and creating intuitive user interfaces that engage and delight.</p>
+            </div>
+            <div class="btn-group">
+                <a href="signup.html" class="btn1">Sign Up</a>
+                <a href="login.html" class="btn2">Log In</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const navbarLinks = document.querySelectorAll('.navbar a');
+        const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+
+        navbarLinks.forEach(link => {
+            if (link.getAttribute('href') === currentPage) {
+                link.classList.add('active');
+            }
+        });
+    </script>
+</body>
+</html>
